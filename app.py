@@ -29,10 +29,10 @@ st.markdown(
 st.title("📅 Calculadora de Jornada de Trabalho")
 
 # Opção para selecionar a duração da jornada
-jornada_horas = st.selectbox("Selecione sua jornada:", ["8h", "9h48min", "12h", "6h"], index=1)
+jornada_horas = st.selectbox("Selecione sua jornada:", ["8h", "9h48min", "10h48min", "6h"], index=1)
 
 # Converter jornada para timedelta
-jornada_mapa = {"8h": timedelta(hours=8), "9h48min": timedelta(hours=9, minutes=48), "12h": timedelta(hours=12), "6h": timedelta(hours=6)}
+jornada_mapa = {"8h": timedelta(hours=8), "9h48min": timedelta(hours=9, minutes=48), "10h48min": timedelta(hours=10, minutes=48), "6h": timedelta(hours=6)}
 jornada = jornada_mapa[jornada_horas]
 
 # Criar uma variável no session_state para armazenar o horário de chegada
